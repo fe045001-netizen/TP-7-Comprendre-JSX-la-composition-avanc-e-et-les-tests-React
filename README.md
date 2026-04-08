@@ -13,6 +13,7 @@ Vous allez créer des composants réutilisables avec :
 
 ## Structure du projet
 tp-jsx-tests/
+
 ├─ src/
 
 │ ├─ App.js # Composant principal
